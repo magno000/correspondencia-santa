@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+    --font-sans: "Plus Jakarta Sans";
+    --font-handwriting: "Caveat";
+}
+
+@layer base {
+    body {
+        font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+        background-color: #0c101d;
+        color: #f1f5f9;
+    }
+}
+
+/* Degradado del panel izquierdo (Noche polar azul/índigo) */
+.left-polar-bg {
+    background: radial-gradient(circle at 15% 20%, rgba(56, 97, 251, 0.22), transparent 50%),
+        radial-gradient(circle at 80% 85%, rgba(124, 58, 237, 0.2), transparent 55%),
+        linear-gradient(160deg, #0d162c 0%, #151b3b 50%, #1c1942 100%);
+}
+
+/* Degradado del panel derecho (Taller navideño carmesí oscuro) */
+.right-crimson-bg {
+    background: radial-gradient(circle at 75% 15%, rgba(220, 38, 38, 0.28), transparent 55%),
+        radial-gradient(circle at 20% 80%, rgba(153, 27, 27, 0.22), transparent 50%),
+        linear-gradient(165deg, #2b090e 0%, #1d0911 45%, #120914 100%);
+}
+
+/* Efecto cristal oscuro (Glassmorphism) */
+.glass-card-dark {
+    background: rgba(15, 20, 38, 0.72);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-crimson {
+    background: rgba(24, 14, 22, 0.78);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+/* Barra de desplazamiento sutil */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(15, 23, 42, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.25);
+    border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(148, 163, 184, 0.45);
+}

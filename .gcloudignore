@@ -1,0 +1,9 @@
+@"
+.gitignore
+node_modules
+.next
+.git
+.env*
+npm-debug.log*
+.DS_Store
+"@ | Set-Content -Path ".gcloudignore" -Encoding UTF8
